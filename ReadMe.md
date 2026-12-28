@@ -1,6 +1,5 @@
 # 👋 Hi, I'm Shivam Mohan  
-
-💫 About Me:👋<br><br>I'm a Computer Science Engineering student and a passionate developer who loves building practical web applications and exploring new technologies.<br><br>- 🔭 **Currently working on:** Web Development projects using Django REST Framework and React.js.<br>- 🤝 **Looking to collaborate on:** Open-source projects and innovative web applications.<br>- 🌱 **Currently learning:** React.js, PostgreSQL, AI, and Generative AI.<br>- 💡 **Ask me about:** Python, Django, DRF, React.js, Tailwind CSS, and PostgreSQL.<br>- 🧠 **Exploring:** Artificial Intelligence, Generative AI, and AI-powered applications.<br>- ⚡ **Fun fact:** I love turning ideas into real-world projects and learning by building!
+I'm a Computer Science Engineering student and a passionate developer who loves building practical web applications and exploring new technologies.<br><br>- 🔭 **Currently working on:** Web Development projects using Django REST Framework and React.js.<br>- 🤝 **Looking to collaborate on:** Open-source projects and innovative web applications.<br>- 🌱 **Currently learning:** React.js, PostgreSQL, AI, and Generative AI.<br>- 💡 **Ask me about:** Python, Django, DRF, React.js, Tailwind CSS, and PostgreSQL.<br>- 🧠 **Exploring:** Artificial Intelligence, Generative AI, and AI-powered applications.<br>- ⚡ **Fun fact:** I love turning ideas into real-world projects and learning by building!
 
 
 ## 🌐 Socials:
@@ -13,13 +12,5 @@
 ![](https://streak-stats.demolab.com/?user=shivam-099&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=shivam-099&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shivam-099&theme=onedark&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=shivam-099&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=shivam-099&icon=0&color=1)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
